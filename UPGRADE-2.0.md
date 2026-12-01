@@ -9,7 +9,7 @@ gateway-level background; this document covers what a **Sylius shop upgrading th
 Already on a 2.0 pre-release? Read the sections from your version on:
 [Upgrading from an earlier 2.0 alpha](#upgrading-from-an-earlier-20-alpha) lists what changed from `v2.0.0-alpha.2` to
 `v2.0.0-beta.1`, [Upgrading from v2.0.0-beta.1](#upgrading-from-v200-beta1) what changed in `v2.0.0-beta.2`, and
-[Upgrading from v2.0.0-beta.2](#upgrading-from-v200-beta2) what changed since.
+[Upgrading from v2.0.0-beta.2](#upgrading-from-v200-beta2) what changed in `v2.0.0-beta.3`.
 
 ## Requirements
 
